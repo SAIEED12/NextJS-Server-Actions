@@ -1,0 +1,42 @@
+[
+    {
+      "id": 1,
+      "title": "Complete React Assignment",
+      "description": "Finish the todo app using React and Tailwind CSS.",
+      "status": "Pending",
+      "priority": "High",
+      "dueDate": "2026-04-22"
+    },
+    {
+      "id": 2,
+      "title": "Study Next.js Routing",
+      "description": "Learn App Router, dynamic routes, and nested layouts.",
+      "status": "In Progress",
+      "priority": "Medium",
+      "dueDate": "2026-04-24"
+    },
+    {
+      "id": 3,
+      "title": "Solve Codeforces Problems",
+      "description": "Solve at least 3 beginner-level problems.",
+      "status": "Pending",
+      "priority": "High",
+      "dueDate": "2026-04-21"
+    },
+    {
+      "id": 4,
+      "title": "Update GitHub README",
+      "description": "Improve project documentation with screenshots and setup guide.",
+      "status": "Completed",
+      "priority": "Low",
+      "dueDate": "2026-04-18"
+    },
+    {
+      "id": 5,
+      "title": "Practice JavaScript ES6",
+      "description": "Revise destructuring, spread operator, promises, and async/await.",
+      "status": "In Progress",
+      "priority": "Medium",
+      "dueDate": "2026-04-25"
+    }
+  ]
